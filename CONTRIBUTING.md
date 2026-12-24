@@ -33,7 +33,8 @@ pnpm dev          # http://127.0.0.1:5173
 ```
 
 Run the backend with `python -m uvicorn dra.main:app --host 127.0.0.1 --port 8000`
-from `server/`.
+from `server/`. A no-key demo of the static pipeline is available with
+`python examples/run_static_research.py <path-to-driver.sys>`.
 
 ## Commit conventions
 
@@ -50,7 +51,9 @@ imperative mood and scope it where useful (`feat(triage): ...`).
 4. Add tests for behaviour changes. Evidence, QA gate and triage changes
    need both positive and negative cases.
 5. Update the affected documentation when behaviour or configuration
-   changes. Docs describe what the repository does today.
+   changes. Docs describe what the repository does today. Record
+   user-visible changes in [CHANGELOG.md](CHANGELOG.md) under `[Unreleased]`
+   and keep [docs/roadmap.md](docs/roadmap.md) current when an item ships.
 
 ## Evidence integrity
 

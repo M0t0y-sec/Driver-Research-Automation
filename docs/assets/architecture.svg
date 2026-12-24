@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690" role="img" aria-label="DRA system architecture">
+  <defs>
+    <linearGradient id="a-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B16"/>
+      <stop offset="0.6" stop-color="#0B1229"/>
+      <stop offset="1" stop-color="#0A0F22"/>
+    </linearGradient>
+    <pattern id="a-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="a-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <clipPath id="a-clip">
+      <rect width="1200" height="690" rx="24"/>
+    </clipPath>
+    <marker id="a-arrow" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0.8 L7.2 4 L0 7.2 Z" fill="#94A3B8"/>
+    </marker>
+    <marker id="a-arrow-green" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0.8 L7.2 4 L0 7.2 Z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#a-clip)">
+    <rect width="1200" height="690" fill="url(#a-bg)"/>
+    <rect width="1200" height="690" fill="url(#a-grid)"/>
+    <circle cx="100" cy="30" r="230" fill="#22D3EE" opacity="0.10" filter="url(#a-blur)"/>
+    <circle cx="1100" cy="660" r="250" fill="#8B5CF6" opacity="0.14" filter="url(#a-blur)"/>
+
+    <!-- header -->
+    <text x="36" y="48" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">System architecture</text>
+    <text x="36" y="70" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#94A3B8">Web console → FastAPI → LangGraph research pipeline → Tool Gateway → evidence / QA gate → VirtualBox lab + WinDbg</text>
+
+    <!-- Web console -->
+    <rect x="36" y="104" width="252" height="176" rx="16" fill="#22D3EE" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="56" y="135" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#E2E8F0">Web console</text>
+    <text x="270" y="134" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#67E8F9" fill-opacity="0.85">web/</text>
+    <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.2" fill="#CBD5E1">
+      <text x="56" y="162">React 18 · Vite · TypeScript</text>
+      <text x="56" y="185">TanStack Query · React Router</text>
+      <text x="56" y="208">Dashboard · Projects · Targets</text>
+      <text x="56" y="231">Research runs · Findings · Evidence</text>
+      <text x="56" y="254">QA reviews · Approvals · Lab · Tools</text>
+    </g>
+
+    <!-- Web -> Server -->
+    <line x1="288" y1="192" x2="349" y2="192" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+    <text x="290" y="183" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#94A3B8">/api</text>
+
+    <!-- Server panel -->
+    <rect x="356" y="104" width="520" height="500" rx="18" fill="#818CF8" fill-opacity="0.045" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="376" y="136" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#E2E8F0">DRA server · FastAPI</text>
+    <text x="856" y="135" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#C4B5FD" fill-opacity="0.85">server/</text>
+
+    <!-- API routers -->
+    <rect x="376" y="152" width="480" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="392" y="174" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.8" font-weight="600" fill="#E2E8F0">FastAPI routers</text>
+    <text x="392" y="194" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.2" fill="#94A3B8">/health /dashboard /projects /targets /research /reads /lab</text>
+
+    <line x1="616" y1="206" x2="616" y2="219" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+
+    <!-- Pipeline -->
+    <rect x="376" y="226" width="480" height="78" rx="12" fill="#818CF8" fill-opacity="0.10" stroke="#818CF8" stroke-opacity="0.55"/>
+    <text x="392" y="250" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.8" font-weight="600" fill="#E2E8F0">LangGraph research pipeline</text>
+    <text x="840" y="249" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#C4B5FD">19 nodes</text>
+    <text x="392" y="270" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.6" fill="#A5B4FC">planner -&gt; recon -&gt; reverse -&gt; hypothesis -&gt; hypothesis_ranking</text>
+    <text x="392" y="286" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.6" fill="#A5B4FC">-&gt; ... -&gt; triage -&gt; evidence_registrar -&gt; qa_auditor -&gt; reporter</text>
+
+    <!-- Pipeline -> Gateway / Evidence -->
+    <line x1="490" y1="304" x2="490" y2="315" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+    <line x1="742" y1="304" x2="742" y2="315" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+
+    <!-- Tool Gateway -->
+    <rect x="376" y="322" width="228" height="94" rx="12" fill="#FBBF24" fill-opacity="0.07" stroke="#FBBF24" stroke-opacity="0.45"/>
+    <text x="392" y="346" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.8" font-weight="600" fill="#E2E8F0">Tool Gateway</text>
+    <g font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.8" fill="#CBD5E1">
+      <text x="392" y="366">policy · approval</text>
+      <text x="392" y="382">audit log · idempotency</text>
+      <text x="392" y="398">artifact hashes</text>
+    </g>
+
+    <!-- Evidence + QA -->
+    <rect x="628" y="322" width="228" height="94" rx="12" fill="#34D399" fill-opacity="0.07" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="644" y="346" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.8" font-weight="600" fill="#E2E8F0">Evidence + QA gate</text>
+    <g font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.6" fill="#CBD5E1">
+      <text x="644" y="366">kinds · strength E0–E7 · lineage</text>
+      <text x="644" y="382">rule → evidence gate → LLM</text>
+      <text x="644" y="398">veto is final (no LLM call)</text>
+    </g>
+
+    <!-- Gateway / Evidence -> Storage -->
+    <line x1="490" y1="416" x2="490" y2="431" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+    <line x1="742" y1="416" x2="742" y2="431" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+
+    <!-- Storage -->
+    <rect x="376" y="438" width="480" height="60" rx="12" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="392" y="460" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.8" font-weight="600" fill="#E2E8F0">Local JSON store + artifact directory</text>
+    <text x="392" y="480" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#94A3B8">records · audit.log.jsonl · content-addressed blobs (SHA-256)</text>
+
+    <!-- Guards -->
+    <rect x="376" y="518" width="228" height="64" rx="12" fill="#22D3EE" fill-opacity="0.05" stroke="#22D3EE" stroke-opacity="0.32"/>
+    <text x="392" y="540" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Authorization guard</text>
+    <g font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.4" fill="#94A3B8">
+      <text x="392" y="557">authorized_use=true required</text>
+      <text x="392" y="571">before upload / research</text>
+    </g>
+
+    <rect x="628" y="518" width="228" height="64" rx="12" fill="#A78BFA" fill-opacity="0.05" stroke="#A78BFA" stroke-opacity="0.35"/>
+    <text x="644" y="540" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Untrusted input wrapper</text>
+    <g font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="9.4" fill="#94A3B8">
+      <text x="644" y="557">16 KB truncation · pattern flags</text>
+      <text x="644" y="571">&lt;UNTRUSTED_DATA&gt; envelope</text>
+    </g>
+
+    <!-- Pipeline -> LLM -->
+    <path d="M856 278 H882 V176 H913" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+    <text x="860" y="266" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.5" fill="#94A3B8">prompts</text>
+
+    <!-- LLM provider -->
+    <rect x="920" y="104" width="244" height="136" rx="16" fill="#FBBF24" fill-opacity="0.06" stroke="#FBBF24" stroke-opacity="0.45"/>
+    <text x="940" y="135" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#E2E8F0">LLM provider</text>
+    <text x="1144" y="134" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#FDE68A" fill-opacity="0.85">llm/</text>
+    <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" fill="#CBD5E1">
+      <text x="940" y="162">Anthropic Claude</text>
+      <text x="940" y="184" fill="#94A3B8">deterministic mock by default</text>
+      <text x="940" y="206" fill="#94A3B8">tier router: small / mid / large</text>
+      <text x="940" y="226" fill="#94A3B8">structured JSON output</text>
+    </g>
+
+    <!-- Server <-> Lab -->
+    <line x1="876" y1="400" x2="913" y2="400" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+    <path d="M920 352 H898 V288 H877" fill="none" stroke="#34D399" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a-arrow-green)"/>
+    <text x="904" y="284" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="9.5" fill="#6EE7B7">crash records</text>
+
+    <!-- VirtualBox lab -->
+    <rect x="920" y="296" width="244" height="196" rx="16" fill="#34D399" fill-opacity="0.06" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="940" y="326" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#E2E8F0">VirtualBox lab</text>
+    <text x="1144" y="325" text-anchor="end" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10" fill="#A7F3D0" fill-opacity="0.85">lab/</text>
+    <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.8" fill="#CBD5E1">
+      <text x="940" y="354">VBoxManage provider</text>
+      <text x="940" y="376" fill="#94A3B8">golden snapshot + health check</text>
+      <text x="940" y="398" fill="#94A3B8">COM1 kernel-debug pipe</text>
+      <text x="940" y="420" fill="#94A3B8">kd.exe !analyze -v capture</text>
+      <text x="940" y="442" fill="#94A3B8">VM fingerprint</text>
+      <text x="940" y="464" fill="#94A3B8">disposable VM lifecycle</text>
+    </g>
+
+    <!-- Server -> Target -->
+    <path d="M876 470 H896 V562 H913" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#a-arrow)"/>
+
+    <!-- Target -->
+    <rect x="920" y="516" width="244" height="92" rx="16" fill="#22D3EE" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="940" y="546" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#E2E8F0">Target .sys driver</text>
+    <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.8" fill="#CBD5E1">
+      <text x="940" y="570">uploaded artifact (SHA-256)</text>
+      <text x="940" y="592" fill="#94A3B8">read as bytes · never executed</text>
+    </g>
+
+    <!-- Legend -->
+    <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#94A3B8">
+      <circle cx="44" cy="634" r="4.5" fill="#22D3EE"/>
+      <text x="56" y="638">interface / target</text>
+      <circle cx="184" cy="634" r="4.5" fill="#818CF8"/>
+      <text x="196" y="638">orchestration</text>
+      <circle cx="300" cy="634" r="4.5" fill="#FBBF24"/>
+      <text x="312" y="638">gateway / LLM</text>
+      <circle cx="426" cy="634" r="4.5" fill="#34D399"/>
+      <text x="438" y="638">evidence / lab</text>
+      <line x1="556" y1="634" x2="586" y2="634" stroke="#34D399" stroke-width="1.6" stroke-dasharray="5 4"/>
+      <text x="594" y="638">crash records flow into triage</text>
+    </g>
+    <text x="36" y="668" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#64748B">Every tool call is policy-checked, audited and idempotent · details in docs/architecture.md</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="689" rx="23.5" fill="none" stroke="#22D3EE" stroke-opacity="0.16"/>
+</svg>

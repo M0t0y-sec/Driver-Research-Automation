@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="DRA logo">
+  <defs>
+    <linearGradient id="logo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121C38"/>
+      <stop offset="1" stop-color="#070B16"/>
+    </linearGradient>
+    <linearGradient id="logo-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.55" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="logo-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.30"/>
+    </linearGradient>
+    <filter id="logo-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#logo-bg)"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="55.5" fill="none" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="2"/>
+
+  <path d="M128 34 L206 64 V128 C206 176 172 208 128 224 C84 208 50 176 50 128 V64 Z"
+        fill="url(#logo-fill)" stroke="url(#logo-accent)" stroke-width="7" stroke-linejoin="round" filter="url(#logo-glow)"/>
+
+  <rect x="94" y="96" width="68" height="68" rx="12" fill="#0B1226" stroke="url(#logo-accent)" stroke-width="4"/>
+
+  <g stroke="#67E8F9" stroke-width="5" stroke-linecap="round">
+    <line x1="110" y1="84" x2="110" y2="96"/>
+    <line x1="128" y1="84" x2="128" y2="96"/>
+    <line x1="146" y1="84" x2="146" y2="96"/>
+    <line x1="110" y1="164" x2="110" y2="176"/>
+    <line x1="128" y1="164" x2="128" y2="176"/>
+    <line x1="146" y1="164" x2="146" y2="176"/>
+    <line x1="82" y1="114" x2="94" y2="114"/>
+    <line x1="82" y1="130" x2="94" y2="130"/>
+    <line x1="82" y1="146" x2="94" y2="146"/>
+    <line x1="162" y1="114" x2="174" y2="114"/>
+    <line x1="162" y1="130" x2="174" y2="130"/>
+    <line x1="162" y1="146" x2="174" y2="146"/>
+  </g>
+
+  <path d="M103 132 H116 L123 116 L133 146 L140 132 H153"
+        fill="none" stroke="#E0F2FE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

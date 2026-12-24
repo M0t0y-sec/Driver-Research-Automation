@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use DRA in research or tooling, please cite it as below."
+title: "DRA — Driver Research Automation"
+type: software
+version: 0.1.0
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/M0t0y-sec/Driver-Research-Automation"
+url: "https://github.com/M0t0y-sec/Driver-Research-Automation"
+authors:
+  - name: "M0t0y-sec"
+keywords:
+  - windows-kernel-driver
+  - security-research
+  - vulnerability-research
+  - static-analysis
+  - langgraph
+  - multi-agent
+  - llm
+  - windbg

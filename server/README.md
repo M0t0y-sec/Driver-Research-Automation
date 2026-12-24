@@ -36,6 +36,15 @@ python -m pytest -q
 The suite covers static analysis, the research graph, evidence/QA gates,
 crash triage, PoC generation, lab health checks and the LLM provider layer.
 
+## Static research demo
+
+```bash
+python examples/run_static_research.py C:\Windows\System32\drivers\beep.sys
+```
+
+Runs the 19-node static pipeline with the mock LLM in temporary storage and
+prints a JSON summary. No API key, no VM, and no files left behind.
+
 ## Package layout
 
 ```text
@@ -56,6 +65,7 @@ dra/
   compliance/   authorization, threat model, variant policy
   models/       Pydantic v2 models
   prompts/      prompt builders
+examples/       no-key static research demo
 scripts/        live LLM smoke test
 tests/          pytest suite
 ```

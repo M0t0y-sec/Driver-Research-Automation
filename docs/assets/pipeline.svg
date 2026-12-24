@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 386" width="1200" height="386" role="img" aria-label="DRA research pipeline: 19 LangGraph nodes in four stages">
+  <defs>
+    <linearGradient id="p-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B16"/>
+      <stop offset="0.6" stop-color="#0B1229"/>
+      <stop offset="1" stop-color="#0A0F22"/>
+    </linearGradient>
+    <pattern id="p-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="p-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <clipPath id="p-clip">
+      <rect width="1200" height="386" rx="24"/>
+    </clipPath>
+    <marker id="p-arrow" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M0 0.8 L7.2 4 L0 7.2 Z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#p-clip)">
+    <rect width="1200" height="386" fill="url(#p-bg)"/>
+    <rect width="1200" height="386" fill="url(#p-grid)"/>
+    <circle cx="120" cy="20" r="220" fill="#22D3EE" opacity="0.10" filter="url(#p-blur)"/>
+    <circle cx="1080" cy="380" r="230" fill="#8B5CF6" opacity="0.14" filter="url(#p-blur)"/>
+
+    <text x="32" y="46" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">Research pipeline</text>
+    <text x="32" y="68" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#94A3B8">19 LangGraph nodes · left to right, top to bottom · state carries IDs and summaries; large records stay in the store</text>
+
+    <!-- Row 1 nodes -->
+    <g font-family="JetBrains Mono, Consolas, Menlo, monospace">
+      <!-- stage 1: cyan -->
+      <g>
+        <rect x="24" y="96" width="108" height="46" rx="10" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="33" y="110" font-size="8.5" fill="#22D3EE" fill-opacity="0.85">01</text>
+        <text x="78" y="127" font-size="9.5" text-anchor="middle" fill="#E2E8F0">planner</text>
+      </g>
+      <g>
+        <rect x="140" y="96" width="108" height="46" rx="10" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="149" y="110" font-size="8.5" fill="#22D3EE" fill-opacity="0.85">02</text>
+        <text x="194" y="127" font-size="9.5" text-anchor="middle" fill="#E2E8F0">recon</text>
+      </g>
+      <g>
+        <rect x="256" y="96" width="108" height="46" rx="10" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="265" y="110" font-size="8.5" fill="#22D3EE" fill-opacity="0.85">03</text>
+        <text x="310" y="127" font-size="9.5" text-anchor="middle" fill="#E2E8F0">reverse</text>
+      </g>
+      <!-- stage 2: violet -->
+      <g>
+        <rect x="372" y="96" width="108" height="46" rx="10" fill="#A78BFA" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="381" y="110" font-size="8.5" fill="#A78BFA" fill-opacity="0.9">04</text>
+        <text x="426" y="127" font-size="9.5" text-anchor="middle" fill="#E2E8F0">hypothesis</text>
+      </g>
+      <g>
+        <rect x="488" y="96" width="108" height="46" rx="10" fill="#A78BFA" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="497" y="110" font-size="8.5" fill="#A78BFA" fill-opacity="0.9">05</text>
+        <text x="542" y="127" font-size="8.8" text-anchor="middle" fill="#E2E8F0">hypothesis_ranking</text>
+      </g>
+      <g>
+        <rect x="604" y="96" width="108" height="46" rx="10" fill="#A78BFA" fill-opacity="0.04" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4"/>
+        <text x="613" y="110" font-size="8.5" fill="#A78BFA" fill-opacity="0.6">06</text>
+        <text x="658" y="127" font-size="8.8" text-anchor="middle" fill="#94A3B8">input_generation</text>
+      </g>
+      <g>
+        <rect x="720" y="96" width="108" height="46" rx="10" fill="#A78BFA" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="729" y="110" font-size="8.5" fill="#A78BFA" fill-opacity="0.9">07</text>
+        <text x="774" y="127" font-size="8.8" text-anchor="middle" fill="#E2E8F0">experiment_planner</text>
+      </g>
+      <g>
+        <rect x="836" y="96" width="108" height="46" rx="10" fill="#A78BFA" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="845" y="110" font-size="8.5" fill="#A78BFA" fill-opacity="0.9">08</text>
+        <text x="890" y="127" font-size="9.5" text-anchor="middle" fill="#E2E8F0">validation</text>
+      </g>
+      <!-- stage 3: amber -->
+      <g>
+        <rect x="952" y="96" width="108" height="46" rx="10" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="961" y="110" font-size="8.5" fill="#FBBF24" fill-opacity="0.9">09</text>
+        <text x="1006" y="127" font-size="9.5" text-anchor="middle" fill="#E2E8F0">triage</text>
+      </g>
+      <g>
+        <rect x="1068" y="96" width="108" height="46" rx="10" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="1077" y="110" font-size="8.5" fill="#FBBF24" fill-opacity="0.9">10</text>
+        <text x="1122" y="127" font-size="9.5" text-anchor="middle" fill="#E2E8F0">root_cause</text>
+      </g>
+
+      <!-- arrows row 1 -->
+      <g stroke="#64748B" stroke-width="1.4" marker-end="url(#p-arrow)">
+        <line x1="132" y1="119" x2="139" y2="119"/>
+        <line x1="248" y1="119" x2="255" y2="119"/>
+        <line x1="364" y1="119" x2="371" y2="119"/>
+        <line x1="480" y1="119" x2="487" y2="119"/>
+        <line x1="596" y1="119" x2="603" y2="119"/>
+        <line x1="712" y1="119" x2="719" y2="119"/>
+        <line x1="828" y1="119" x2="835" y2="119"/>
+        <line x1="944" y1="119" x2="951" y2="119"/>
+        <line x1="1060" y1="119" x2="1067" y2="119"/>
+      </g>
+
+      <!-- stage bars row 1 -->
+      <rect x="24" y="150" width="340" height="4" rx="2" fill="#22D3EE" fill-opacity="0.55"/>
+      <rect x="372" y="150" width="572" height="4" rx="2" fill="#A78BFA" fill-opacity="0.55"/>
+      <rect x="952" y="150" width="224" height="4" rx="2" fill="#FBBF24" fill-opacity="0.55"/>
+      <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">
+        <text x="24" y="172" fill="#67E8F9">1 · Static grounding</text>
+        <text x="372" y="172" fill="#C4B5FD">2 · Hypothesis &amp; experiment design</text>
+        <text x="952" y="172" fill="#FDE68A">3 · Crash triage</text>
+      </g>
+
+      <!-- snake arrow to row 2 -->
+      <path d="M1122 142 V188 Q1122 196 1114 196 H86 Q78 196 78 204 V221" fill="none" stroke="#64748B" stroke-width="1.6" marker-end="url(#p-arrow)"/>
+
+      <!-- Row 2 nodes -->
+      <!-- stage 3 continued: amber -->
+      <g>
+        <rect x="24" y="222" width="108" height="46" rx="10" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="33" y="236" font-size="8.5" fill="#FBBF24" fill-opacity="0.9">11</text>
+        <text x="78" y="253" font-size="9.5" text-anchor="middle" fill="#E2E8F0">impact</text>
+      </g>
+      <g>
+        <rect x="140" y="222" width="108" height="46" rx="10" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="149" y="236" font-size="8.5" fill="#FBBF24" fill-opacity="0.9">12</text>
+        <text x="194" y="253" font-size="9.5" text-anchor="middle" fill="#E2E8F0">exploitability</text>
+      </g>
+      <!-- stage 4: emerald -->
+      <g>
+        <rect x="256" y="222" width="108" height="46" rx="10" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="265" y="236" font-size="8.5" fill="#34D399" fill-opacity="0.9">13</text>
+        <text x="310" y="253" font-size="8.8" text-anchor="middle" fill="#E2E8F0">evidence_registrar</text>
+      </g>
+      <g>
+        <rect x="372" y="222" width="108" height="46" rx="10" fill="#34D399" fill-opacity="0.04" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4"/>
+        <text x="381" y="236" font-size="8.5" fill="#34D399" fill-opacity="0.6">14</text>
+        <text x="426" y="253" font-size="9.5" text-anchor="middle" fill="#94A3B8">telemetry</text>
+      </g>
+      <g>
+        <rect x="488" y="222" width="108" height="46" rx="10" fill="#34D399" fill-opacity="0.04" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4"/>
+        <text x="497" y="236" font-size="8.5" fill="#34D399" fill-opacity="0.6">15</text>
+        <text x="542" y="253" font-size="9.5" text-anchor="middle" fill="#94A3B8">visibility</text>
+      </g>
+      <g>
+        <rect x="604" y="222" width="108" height="46" rx="10" fill="#34D399" fill-opacity="0.04" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4"/>
+        <text x="613" y="236" font-size="8.5" fill="#34D399" fill-opacity="0.6">16</text>
+        <text x="658" y="253" font-size="9.5" text-anchor="middle" fill="#94A3B8">detection</text>
+      </g>
+      <g>
+        <rect x="720" y="222" width="108" height="46" rx="10" fill="#34D399" fill-opacity="0.04" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="5 4"/>
+        <text x="729" y="236" font-size="8.5" fill="#34D399" fill-opacity="0.6">17</text>
+        <text x="774" y="253" font-size="9.5" text-anchor="middle" fill="#94A3B8">robustness</text>
+      </g>
+      <g>
+        <rect x="836" y="222" width="108" height="46" rx="10" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="845" y="236" font-size="8.5" fill="#34D399" fill-opacity="0.9">18</text>
+        <text x="890" y="253" font-size="9.5" text-anchor="middle" fill="#E2E8F0">qa_auditor</text>
+      </g>
+      <g>
+        <rect x="952" y="222" width="108" height="46" rx="10" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.3"/>
+        <text x="961" y="236" font-size="8.5" fill="#34D399" fill-opacity="0.9">19</text>
+        <text x="1006" y="253" font-size="9.5" text-anchor="middle" fill="#E2E8F0">reporter</text>
+      </g>
+
+      <!-- arrows row 2 -->
+      <g stroke="#64748B" stroke-width="1.4" marker-end="url(#p-arrow)">
+        <line x1="132" y1="245" x2="139" y2="245"/>
+        <line x1="248" y1="245" x2="255" y2="245"/>
+        <line x1="364" y1="245" x2="371" y2="245"/>
+        <line x1="480" y1="245" x2="487" y2="245"/>
+        <line x1="596" y1="245" x2="603" y2="245"/>
+        <line x1="712" y1="245" x2="719" y2="245"/>
+        <line x1="828" y1="245" x2="835" y2="245"/>
+        <line x1="944" y1="245" x2="951" y2="245"/>
+      </g>
+
+      <!-- stage bars row 2 -->
+      <rect x="24" y="276" width="224" height="4" rx="2" fill="#FBBF24" fill-opacity="0.55"/>
+      <rect x="256" y="276" width="804" height="4" rx="2" fill="#34D399" fill-opacity="0.55"/>
+      <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">
+        <text x="24" y="298" fill="#FDE68A">3 · Impact &amp; exploitability</text>
+        <text x="256" y="298" fill="#6EE7B7">4 · Evidence, detection &amp; QA gate</text>
+      </g>
+
+      <!-- end marker -->
+      <text x="1074" y="253" font-size="9" fill="#34D399">END</text>
+    </g>
+
+    <!-- legend -->
+    <g font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#94A3B8">
+      <circle cx="30" cy="330" r="4.5" fill="#22D3EE"/>
+      <text x="42" y="334">static grounding</text>
+      <circle cx="150" cy="330" r="4.5" fill="#A78BFA"/>
+      <text x="162" y="334">hypothesis &amp; experiment design</text>
+      <circle cx="364" cy="330" r="4.5" fill="#FBBF24"/>
+      <text x="376" y="334">deterministic triage</text>
+      <circle cx="488" cy="330" r="4.5" fill="#34D399"/>
+      <text x="500" y="334">evidence, detection &amp; QA</text>
+      <rect x="668" y="321" width="20" height="13" rx="4" fill="none" stroke="#94A3B8" stroke-opacity="0.7" stroke-dasharray="4 3"/>
+      <text x="696" y="334">placeholder / no live execution</text>
+    </g>
+    <text x="24" y="366" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="10.5" fill="#64748B">ResearchState: IDs + summaries + status · AgentOps loads large records from the local JSON store</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="385" rx="23.5" fill="none" stroke="#22D3EE" stroke-opacity="0.16"/>
+</svg>

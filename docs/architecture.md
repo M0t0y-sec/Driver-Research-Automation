@@ -4,6 +4,8 @@ This document describes what the repository implements today. The
 forward-looking design record lives in [`docs/design/`](design/README.md)
 (Chinese).
 
+![DRA system architecture](assets/architecture.svg)
+
 ## 1. System overview
 
 DRA is three cooperating parts:
@@ -50,6 +52,8 @@ store and are loaded by agents through `AgentOps`
 `server/dra/graph/subgraphs/research.py`.
 
 ## 2. Research pipeline
+
+![DRA research pipeline](assets/pipeline.svg)
 
 The graph runs these nodes in order:
 

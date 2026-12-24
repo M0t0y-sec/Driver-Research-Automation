@@ -2,6 +2,8 @@
 
 本文描述仓库当前实现。前瞻性的设计记录在 [`docs/design/`](design/README.md)。
 
+![DRA 系统架构](assets/architecture.svg)
+
 ## 1. 系统组成
 
 DRA 由三部分组成：
@@ -44,6 +46,8 @@ flowchart LR
 图状态 `ResearchState`（`server/dra/graph/state.py`）只保存 ID、摘要、状态和路由字段。大型记录存放在存储层，Agent 通过 `AgentOps`（`server/dra/agents/_ops.py`）读写。流水线定义在 `server/dra/graph/subgraphs/research.py`。
 
 ## 2. 研究流水线
+
+![DRA 研究流水线](assets/pipeline.svg)
 
 图按以下顺序执行 19 个节点：
 
