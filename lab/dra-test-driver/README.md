@@ -136,10 +136,8 @@ print(result.category, result.attribution)
 
 ## 清理
 
-验证完成后从 guest 卸载驱动，删除测试证书：
+验证完成后在 guest 内卸载驱动，同时删除驱动文件与测试证书：
 
 ```powershell
 .\install.ps1 -Action remove
-Get-ChildItem Cert:\LocalMachine\Root | Where-Object { $_.Subject -eq 'CN=DraTestDriverTest' } | Remove-Item
-Get-ChildItem Cert:\LocalMachine\TrustedPublisher | Where-Object { $_.Subject -eq 'CN=DraTestDriverTest' } | Remove-Item
 ```

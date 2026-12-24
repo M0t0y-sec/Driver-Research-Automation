@@ -5,7 +5,7 @@ Run it once a key exists::
     cd server
     export DRA_ANTHROPIC_API_KEY=...      # bash
     # $env:DRA_ANTHROPIC_API_KEY="..."    # PowerShell
-    D:/every/python/python313/python.exe scripts/smoke_live_llm.py
+    python scripts/smoke_live_llm.py
 
 It performs two *real* model calls against the file named by ``--path``
 (default: ``C:\\Windows\\System32\\drivers\\beep.sys``):

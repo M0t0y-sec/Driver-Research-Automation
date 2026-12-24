@@ -38,7 +38,7 @@ export default function SettingsPage() {
           The frontend is a Vite + React + TypeScript SPA that talks to the FastAPI server through the
           <code className="mx-1 rounded bg-white/[0.05] px-1 py-0.5 font-mono text-[11px]">/api</code>
           proxy. State is owned by TanStack Query; auth is Phase 2+. The full design is in
-          <code className="mx-1 rounded bg-white/[0.05] px-1 py-0.5 font-mono text-[11px]">DRA — Driver Research Automation 整合方案 v2.md</code>.
+          <code className="mx-1 rounded bg-white/[0.05] px-1 py-0.5 font-mono text-[11px]">docs/design/v2-integrated-design.zh-CN.md</code>.
         </p>
       </SectionCard>
     </div>

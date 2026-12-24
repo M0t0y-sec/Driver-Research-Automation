@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/M0t0y-sec/Driver-Research-Automation/security/advisories/new
+    about: Report vulnerabilities in DRA itself privately. Do not open a public issue for them.
+  - name: Read the documentation
+    url: https://github.com/M0t0y-sec/Driver-Research-Automation/blob/main/docs/README.md
+    about: Architecture, lab setup, design records and project policies.

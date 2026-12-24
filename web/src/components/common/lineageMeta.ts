@@ -1,5 +1,5 @@
 // UI design tokens that mirror the server evidence model.
-// See "DRA — Driver Research Automation 整合方案 v2.md" §7.11.1.
+// See docs/design/v2-integrated-design.zh-CN.md §7.11.1.
 
 export const NODE_META: Record<string, { label: string; color: string; ring: string; bg: string; dot: string }> = {
   project: {

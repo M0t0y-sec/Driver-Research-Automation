@@ -1,0 +1,63 @@
+name: Bug report
+description: Report a defect in DRA
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Do not include API keys, real third-party driver
+        binaries, crash dumps from systems you do not own, or exploit code.
+        Security problems in DRA itself go through
+        [private vulnerability reporting](https://github.com/M0t0y-sec/Driver-Research-Automation/security/advisories/new).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Actual behaviour, with the exact error output or logs.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - server (API / pipeline)
+        - web (console)
+        - lab/dra-test-driver
+        - docs / CI
+        - other
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit or version
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Windows version, Python, Node, pnpm, providers (mock/anthropic, mock/virtualbox)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: This report contains no secrets, unauthorized data or real third-party driver binaries.
+          required: true

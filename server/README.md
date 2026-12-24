@@ -1,65 +1,65 @@
 # DRA Server
 
-Phase 0/1 implementation of the DRA platform per the integrated design doc
-(`DRA — Driver Research Automation 整合方案 v2.md`).
+FastAPI backend for DRA (Driver Research Automation). For the project
+overview, architecture and full quick start, see the
+[root README](../README.md) and [docs/architecture.md](../docs/architecture.md).
 
-## Scope this milestone
+## Requirements
 
-- Reference-typed `ResearchState` (only IDs + summaries in LangGraph state)
-- 11-Agent skeleton + Static Research MVP
-- Tool Gateway (async, idempotent, audit, approval)
-- Evidence Registrar with E0-E7 strength + lineage
-- QA Auditor (Rule + Evidence + LLM)
-- Compliance / Authorization framework
-- Untrusted Input Wrapper
-- FastAPI surface covering Phase 0/1 routes; Phase 2+ routes return 501
-- Local JSON + filesystem storage (Postgres/S3 swap-in path preserved)
-- Mock LLM, Mock Lab (real implementations behind interfaces)
+- Python 3.12+ (3.13 is the tested runtime)
+- Windows 10/11 for the lab and kernel-driver workflow
 
-## Quick start
+## Install and run
 
 ```bash
-# Use Python 3.13 (this repo)
-PY="D:/every/python/python313/python.exe"
-
-# (Optional) install deps into a venv
-"$PY" -m venv .venv
-.venv/Scripts/python.exe -m pip install -e ".[dev]"
-
-# Run the API
-"$PY" -m uvicorn dra.main:app --reload --port 8000
-
-# Run tests
-"$PY" -m pytest -q
+cd server
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# Linux/macOS: source .venv/bin/activate
+python -m pip install -e ".[dev]"
+python -m uvicorn dra.main:app --host 127.0.0.1 --port 8000
 ```
 
-## Layout
+- OpenAPI UI: <http://127.0.0.1:8000/docs>
+- Liveness and active providers: `GET /health`
 
+Configuration is read from process environment variables; see
+[`.env.example`](.env.example). The server does not load `.env` files
+automatically.
+
+## Tests
+
+```bash
+python -m pytest -q
 ```
+
+The suite covers static analysis, the research graph, evidence/QA gates,
+crash triage, PoC generation, lab health checks and the LLM provider layer.
+
+## Package layout
+
+```text
 dra/
-  main.py                 FastAPI entry
-  config.py               env / paths
-  models/                 Pydantic v2 data models
-  compliance/             authz, threat model, variant policy
-  untrusted/              untrusted input wrapper
-  storage/                filesystem + repository + artifact store
-  evidence/               evidence registrar + lineage
-  qa/                     QA auditor (rule + evidence + llm)
-  tools/                  tool gateway + policy + approval + audit + tools
-  llm/                    LLM client abstraction + mock + router
-  agents/                 11 agents
-  graph/                  LangGraph state + subgraphs + main graph
-  api/                    FastAPI routers
-tests/                    smoke tests
+  main.py       FastAPI entry point
+  config.py     environment and storage paths
+  api/          FastAPI routers
+  agents/       research graph nodes
+  graph/        LangGraph state machine
+  tools/        tool gateway, policy, approval, audit, built-in tools
+  evidence/     evidence kinds, strength derivation, lineage, registrar
+  qa/           deterministic finding gate + QA auditor
+  lab/          VirtualBox provider, health check, VM fingerprint
+  llm/          provider abstraction, Anthropic client, mock, router
+  triage/       WinDbg parser, defect classification, impact, exploitability
+  untrusted/    untrusted-input wrapper for prompts
+  storage/      local JSON stores and artifact store
+  compliance/   authorization, threat model, variant policy
+  models/       Pydantic v2 models
+  prompts/      prompt builders
+scripts/        live LLM smoke test
+tests/          pytest suite
 ```
 
-## What is NOT in this milestone
-
-- Real LLM calls (mock client)
-- Real Postgres / Redis / S3 (local JSON + filesystem, interfaces preserved)
-- Real Windows Lab / Ghidra / WinDbg (mock_lab)
-- Real PE parsing (pefile absent from the 3.13 env this repo targets)
-- Full Reverse Agent, Validation, Detection, Replay execution
-- OpenAI Agents SDK, MCP (deliberately not introduced in Phase 0/1)
-
-See `../.hermes/plans/dra-implementation.md` for the full plan.
+The design source of truth is
+[`docs/design/v2-integrated-design.zh-CN.md`](../docs/design/v2-integrated-design.zh-CN.md)
+(Chinese).

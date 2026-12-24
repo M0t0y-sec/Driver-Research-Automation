@@ -1,6 +1,6 @@
 // ============================================================================
 // DRA Domain Types — aligned with `server/dra/models/*.py`
-// See: "DRA — Driver Research Automation 整合方案 v2.md" §7 + §8.
+// See: docs/design/v2-integrated-design.zh-CN.md §7 + §8.
 // ============================================================================
 
 // ---------- Common enums (mirror server/dra/models/common.py) ----------

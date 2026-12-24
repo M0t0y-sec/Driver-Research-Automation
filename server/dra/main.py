@@ -32,7 +32,10 @@ def create_app() -> FastAPI:
     app = FastAPI(
         title="DRA — Driver Research Automation",
         version=__version__,
-        description="Phase 0/1 server. Local JSON + filesystem storage. Mock LLM / Lab.",
+        description=(
+            "DRA — Driver Research Automation: LangGraph research pipeline, "
+            "tool gateway, evidence store and QA gate."
+        ),
     )
     app.add_middleware(
         CORSMiddleware,

@@ -1,7 +1,7 @@
 [project]
 name = "dra-server"
 version = "0.1.0"
-description = "DRA - Driver Research Automation server (Phase 0/1)"
+description = "DRA — Driver Research Automation server"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",

@@ -1,0 +1,18 @@
+# Normalise line endings in the repository and keep diffs readable.
+* text=auto
+
+# Shell and source scripts in the repo are authored with LF, except Windows
+# PowerShell scripts which are checked out with CRLF.
+*.sh text eol=lf
+*.ps1 text eol=crlf
+
+# Binary artefacts
+*.cer binary
+*.pfx binary
+*.sys binary
+*.png binary
+*.jpg binary
+*.ico binary
+
+# Lockfiles are generated; keep them out of diff stats noise.
+web/pnpm-lock.yaml linguist-generated=true
